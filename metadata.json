@@ -1,0 +1,6 @@
+{
+  "name": "Elifes",
+  "description": "Elifes — Connect, Share, Discover. A modern social platform with real-time feeds, stories, reels, private messaging, friend connections, and community moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
